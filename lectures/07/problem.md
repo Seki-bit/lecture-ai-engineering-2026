@@ -233,17 +233,17 @@ terraform output
 `terraform output` の表示（値は人によって違います）：
 
 ```text
-api_gateway_url = "https://xxxxxxxxxx.execute-api.us-east-1.amazonaws.com/prod/"
-aws_account_id = "123456789012"
+api_gateway_url = "https://pxj3xiwb32.execute-api.us-east-1.amazonaws.com/prod/"
+aws_account_id = "480754950454"
 aws_region = "us-east-1"
-chat_api_endpoint = "https://xxxxxxxxxx.execute-api.us-east-1.amazonaws.com/prod/chat"
+chat_api_endpoint = "https://pxj3xiwb32.execute-api.us-east-1.amazonaws.com/prod/chat"
 chat_lambda_function_name = "simplechat-chat"
-cloudfront_distribution_id = "EXXXXXXXXXXXXX"
-cloudfront_url = "https://dxxxxxxxxxxxxx.cloudfront.net"
+cloudfront_distribution_id = "E2BAB0HAOGO0MC"
+cloudfront_url = "https://d1ssvd3sduj3yy.cloudfront.net"
 model_id = "us.amazon.nova-lite-v1:0"
-user_pool_client_id = "xxxxxxxxxxxxxxxxxxxxxxxxxx"
-user_pool_id = "us-east-1_xxxxxxxxx"
-website_bucket_name = "simplechat-web-xxxxxxxxxxxxxxxxxxxxxxxxxx"
+user_pool_client_id = "7pjikokll6pr3p3di4qcr7jrv1"
+user_pool_id = "us-east-1_KG5w0NC57"
+website_bucket_name = "simplechat-web-a2371819bbb867156c68653ed0"
 ```
 
 `apply` に保存した計画（`day7.tfplan`）を渡すと、STEP 3 で読んだ内容だけが適用されます。計画を作ったあとに state が変わっていた場合は、`Saved plan is stale` と出て止まります。
